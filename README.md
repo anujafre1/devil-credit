@@ -1,2 +1,1 @@
-# Card-Number
-Cari cc dari termux
+# Card-Number-Generator
